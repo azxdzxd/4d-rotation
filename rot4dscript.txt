@@ -1,0 +1,8 @@
+dark
+lw 0
+alpha 0.1
+
+yz 30
+setaxis
+
+tour 90
